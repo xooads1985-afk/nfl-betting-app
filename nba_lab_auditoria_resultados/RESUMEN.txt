@@ -1,4 +1,4 @@
-Predicciones verificadas: 3110
-Partidos: 1555
+Predicciones verificadas: 3132
+Partidos: 1566
 Incidencias: 0
 La prueba de invariancia temporal se ejecuta aparte y no demuestra ausencia absoluta de fuga de datos.
