@@ -1662,3 +1662,14 @@ id,fecha_utc,local,visitante,finalizado,puntos_local,puntos_visitante
 401909323,2026-11-26T01:30:00+00:00,Houston Rockets,Phoenix Suns,True,116,104
 401909324,2026-11-26T03:00:00+00:00,Golden State Warriors,Sacramento Kings,True,129,110
 401909325,2026-11-26T03:00:00+00:00,Portland Trail Blazers,San Antonio Spurs,True,116,111
+401909326,2026-11-28T00:00:00+00:00,New York Knicks,Miami Heat,True,105,108
+401909327,2026-11-28T00:30:00+00:00,Detroit Pistons,Milwaukee Bucks,True,113,98
+401909328,2026-11-28T00:30:00+00:00,Indiana Pacers,Philadelphia 76ers,True,87,111
+401909329,2026-11-28T00:30:00+00:00,Toronto Raptors,Brooklyn Nets,True,124,100
+401909330,2026-11-28T01:00:00+00:00,Boston Celtics,Atlanta Hawks,True,86,87
+401909331,2026-11-28T01:30:00+00:00,Minnesota Timberwolves,Memphis Grizzlies,True,109,114
+401909332,2026-11-28T02:00:00+00:00,Phoenix Suns,Dallas Mavericks,True,109,113
+401909333,2026-11-28T02:30:00+00:00,San Antonio Spurs,Los Angeles Lakers,True,99,96
+401909334,2026-11-28T02:30:00+00:00,Utah Jazz,Denver Nuggets,True,107,120
+401909335,2026-11-28T02:30:00+00:00,LA Clippers,New Orleans Pelicans,True,104,105
+401909336,2026-11-28T02:30:00+00:00,Portland Trail Blazers,Golden State Warriors,True,116,94
