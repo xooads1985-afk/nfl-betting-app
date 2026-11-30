@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-11-30T08:47:26.899509+00:00",
+  "partido_id": "401910070",
+  "fecha_utc": "2026-12-02T00:30:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Miami Heat",
+  "visitante": "Atlanta Hawks",
+  "proyeccion_local_ensemble": 117.12,
+  "proyeccion_visitante_ensemble": 118.19,
+  "total_modelo_c": 237.58,
+  "total_ensemble": 235.31,
+  "referencia_total_base": 235.8,
+  "edge_total_vs_base": -0.49,
+  "edge_total_modelo_c_vs_base": 1.78,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-02T00:30:00+00:00",
+    "local": "Miami Heat",
+    "visitante": "Atlanta Hawks",
+    "equipos": {
+      "Miami Heat": {
+        "ensemble": 117.12,
+        "modelo_c": 118.22,
+        "referencia_base": 117.3,
+        "edge_vs_base": -0.18,
+        "partidos_previos": 92
+      },
+      "Atlanta Hawks": {
+        "ensemble": 118.19,
+        "modelo_c": 119.36,
+        "referencia_base": 118.5,
+        "edge_vs_base": -0.31,
+        "partidos_previos": 94
+      }
+    },
+    "total_modelo_c": 237.58,
+    "total_ensemble": 235.31,
+    "referencia_total_base": 235.8,
+    "edge_total_vs_base": -0.49,
+    "edge_total_modelo_c_vs_base": 1.78,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
