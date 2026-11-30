@@ -1,20 +1,20 @@
 temporada,grupo,modelo,muestra,MAE,RMSE,sesgo
-Todas,Local,Base,1571,9.879,12.302,-0.597
-Todas,Local,Modelo C,1571,9.806,12.247,-0.262
-Todas,Local,Ridge,1571,9.856,12.339,0.768
-Todas,Local,Bayesiano,1571,9.873,12.307,-0.493
-Todas,Local,Gradient Boosting,1571,9.904,12.389,-0.141
-Todas,Local,Ensemble,1571,9.818,12.285,0.045
-Todas,Local,Regresión lineal,1571,9.871,12.36,0.743
-Todas,Local,Binomial negativa,1571,9.871,12.36,0.743
-Todas,Visitante,Base,1571,9.749,12.248,1.146
-Todas,Visitante,Modelo C,1571,9.716,12.173,1.134
-Todas,Visitante,Ridge,1571,9.681,12.182,0.688
-Todas,Visitante,Bayesiano,1571,9.808,12.312,1.243
-Todas,Visitante,Gradient Boosting,1571,9.799,12.318,1.172
-Todas,Visitante,Ensemble,1571,9.725,12.221,1.034
-Todas,Visitante,Regresión lineal,1571,9.686,12.2,0.622
-Todas,Visitante,Binomial negativa,1571,9.686,12.2,0.622
+Todas,Local,Base,1581,9.87,12.292,-0.58
+Todas,Local,Modelo C,1581,9.796,12.236,-0.244
+Todas,Local,Ridge,1581,9.849,12.328,0.785
+Todas,Local,Bayesiano,1581,9.864,12.296,-0.475
+Todas,Local,Gradient Boosting,1581,9.893,12.377,-0.119
+Todas,Local,Ensemble,1581,9.809,12.273,0.064
+Todas,Local,Regresión lineal,1581,9.863,12.349,0.76
+Todas,Local,Binomial negativa,1581,9.863,12.349,0.76
+Todas,Visitante,Base,1581,9.73,12.232,1.142
+Todas,Visitante,Modelo C,1581,9.695,12.157,1.126
+Todas,Visitante,Ridge,1581,9.661,12.167,0.679
+Todas,Visitante,Bayesiano,1581,9.789,12.295,1.24
+Todas,Visitante,Gradient Boosting,1581,9.777,12.298,1.169
+Todas,Visitante,Ensemble,1581,9.705,12.204,1.029
+Todas,Visitante,Regresión lineal,1581,9.666,12.185,0.613
+Todas,Visitante,Binomial negativa,1581,9.666,12.185,0.613
 2025-26,Local,Base,1219,9.797,12.25,-0.637
 2025-26,Local,Modelo C,1219,9.771,12.239,-0.327
 2025-26,Local,Ridge,1219,9.765,12.274,0.687
@@ -31,19 +31,19 @@ Todas,Visitante,Binomial negativa,1571,9.686,12.2,0.622
 2025-26,Visitante,Ensemble,1219,9.672,12.221,0.953
 2025-26,Visitante,Regresión lineal,1219,9.634,12.213,0.494
 2025-26,Visitante,Binomial negativa,1219,9.634,12.213,0.494
-2026-27,Local,Base,352,10.164,12.482,-0.46
-2026-27,Local,Modelo C,352,9.927,12.274,-0.034
-2026-27,Local,Ridge,352,10.171,12.56,1.049
-2026-27,Local,Bayesiano,352,10.125,12.426,-0.376
-2026-27,Local,Gradient Boosting,352,10.176,12.529,0.298
-2026-27,Local,Ensemble,352,10.113,12.448,0.324
-2026-27,Local,Regresión lineal,352,10.174,12.564,1.061
-2026-27,Local,Binomial negativa,352,10.174,12.564,1.061
-2026-27,Visitante,Base,352,9.912,12.275,1.212
-2026-27,Visitante,Modelo C,352,9.855,12.124,1.2
-2026-27,Visitante,Ridge,352,9.865,12.152,1.064
-2026-27,Visitante,Bayesiano,352,9.908,12.274,1.287
-2026-27,Visitante,Gradient Boosting,352,10.028,12.356,1.599
-2026-27,Visitante,Ensemble,352,9.908,12.22,1.317
-2026-27,Visitante,Regresión lineal,352,9.866,12.153,1.065
-2026-27,Visitante,Binomial negativa,352,9.866,12.153,1.065
+2026-27,Local,Base,362,10.115,12.432,-0.387
+2026-27,Local,Modelo C,362,9.879,12.225,0.037
+2026-27,Local,Ridge,362,10.128,12.509,1.113
+2026-27,Local,Bayesiano,362,10.077,12.376,-0.301
+2026-27,Local,Gradient Boosting,362,10.12,12.472,0.384
+2026-27,Local,Ensemble,362,10.065,12.396,0.399
+2026-27,Local,Regresión lineal,362,10.131,12.513,1.125
+2026-27,Local,Binomial negativa,362,10.131,12.513,1.125
+2026-27,Visitante,Base,362,9.824,12.202,1.194
+2026-27,Visitante,Modelo C,362,9.759,12.055,1.164
+2026-27,Visitante,Ridge,362,9.774,12.086,1.015
+2026-27,Visitante,Bayesiano,362,9.823,12.2,1.273
+2026-27,Visitante,Gradient Boosting,362,9.927,12.272,1.576
+2026-27,Visitante,Ensemble,362,9.816,12.145,1.288
+2026-27,Visitante,Regresión lineal,362,9.774,12.088,1.016
+2026-27,Visitante,Binomial negativa,362,9.774,12.088,1.016
