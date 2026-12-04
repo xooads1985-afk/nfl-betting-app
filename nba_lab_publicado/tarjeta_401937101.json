@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-04T08:06:51.045910+00:00",
+  "partido_id": "401937101",
+  "fecha_utc": "2026-12-07T00:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Oklahoma City Thunder",
+  "visitante": "Los Angeles Lakers",
+  "proyeccion_local_ensemble": 114.84,
+  "proyeccion_visitante_ensemble": 110.95,
+  "total_modelo_c": 227.6,
+  "total_ensemble": 225.79,
+  "referencia_total_base": 226.4,
+  "edge_total_vs_base": -0.61,
+  "edge_total_modelo_c_vs_base": 1.2,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-07T00:00:00+00:00",
+    "local": "Oklahoma City Thunder",
+    "visitante": "Los Angeles Lakers",
+    "equipos": {
+      "Oklahoma City Thunder": {
+        "ensemble": 114.84,
+        "modelo_c": 115.59,
+        "referencia_base": 113.65,
+        "edge_vs_base": 1.19,
+        "partidos_previos": 92
+      },
+      "Los Angeles Lakers": {
+        "ensemble": 110.95,
+        "modelo_c": 112.01,
+        "referencia_base": 112.75,
+        "edge_vs_base": -1.8,
+        "partidos_previos": 94
+      }
+    },
+    "total_modelo_c": 227.6,
+    "total_ensemble": 225.79,
+    "referencia_total_base": 226.4,
+    "edge_total_vs_base": -0.61,
+    "edge_total_modelo_c_vs_base": 1.2,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}

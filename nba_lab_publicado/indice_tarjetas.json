@@ -1,37 +1,13 @@
 {
   "esquema": "nba_indice_publicado_v1",
-  "generado_utc": "2026-12-03T07:55:25.496771+00:00",
+  "generado_utc": "2026-12-04T08:06:51.217100+00:00",
   "cantidad": 10,
   "tarjetas": [
-    {
-      "id": "401910086",
-      "archivo": "tarjeta_401910086.json",
-      "fecha_utc": "2026-12-04T00:30:00+00:00",
-      "generado_utc": "2026-12-03T07:53:23.774206+00:00",
-      "local": "Miami Heat",
-      "visitante": "Washington Wizards"
-    },
-    {
-      "id": "401910087",
-      "archivo": "tarjeta_401910087.json",
-      "fecha_utc": "2026-12-04T01:00:00+00:00",
-      "generado_utc": "2026-12-03T07:53:36.987889+00:00",
-      "local": "Chicago Bulls",
-      "visitante": "Cleveland Cavaliers"
-    },
-    {
-      "id": "401910089",
-      "archivo": "tarjeta_401910089.json",
-      "fecha_utc": "2026-12-04T03:00:00+00:00",
-      "generado_utc": "2026-12-03T07:53:50.336469+00:00",
-      "local": "Portland Trail Blazers",
-      "visitante": "Utah Jazz"
-    },
     {
       "id": "401909450",
       "archivo": "tarjeta_401909450.json",
       "fecha_utc": "2026-12-05T00:00:00+00:00",
-      "generado_utc": "2026-12-03T07:54:03.695295+00:00",
+      "generado_utc": "2026-12-04T08:04:30.280711+00:00",
       "local": "Atlanta Hawks",
       "visitante": "Philadelphia 76ers"
     },
@@ -39,7 +15,7 @@
       "id": "401909451",
       "archivo": "tarjeta_401909451.json",
       "fecha_utc": "2026-12-05T02:30:00+00:00",
-      "generado_utc": "2026-12-03T07:54:17.204426+00:00",
+      "generado_utc": "2026-12-04T08:04:45.882818+00:00",
       "local": "Dallas Mavericks",
       "visitante": "San Antonio Spurs"
     },
@@ -47,7 +23,7 @@
       "id": "401909452",
       "archivo": "tarjeta_401909452.json",
       "fecha_utc": "2026-12-06T00:30:00+00:00",
-      "generado_utc": "2026-12-03T07:54:30.867222+00:00",
+      "generado_utc": "2026-12-04T08:05:01.545924+00:00",
       "local": "Detroit Pistons",
       "visitante": "Boston Celtics"
     },
@@ -55,7 +31,7 @@
       "id": "401909453",
       "archivo": "tarjeta_401909453.json",
       "fecha_utc": "2026-12-06T03:00:00+00:00",
-      "generado_utc": "2026-12-03T07:54:44.691850+00:00",
+      "generado_utc": "2026-12-04T08:05:17.181169+00:00",
       "local": "Portland Trail Blazers",
       "visitante": "Memphis Grizzlies"
     },
@@ -63,7 +39,7 @@
       "id": "401937096",
       "archivo": "tarjeta_401937096.json",
       "fecha_utc": "2026-12-06T20:30:00+00:00",
-      "generado_utc": "2026-12-03T07:54:58.241901+00:00",
+      "generado_utc": "2026-12-04T08:05:32.906611+00:00",
       "local": "Houston Rockets",
       "visitante": "Phoenix Suns"
     },
@@ -71,7 +47,7 @@
       "id": "401937097",
       "archivo": "tarjeta_401937097.json",
       "fecha_utc": "2026-12-06T22:00:00+00:00",
-      "generado_utc": "2026-12-03T07:55:11.793894+00:00",
+      "generado_utc": "2026-12-04T08:05:48.521544+00:00",
       "local": "Utah Jazz",
       "visitante": "Milwaukee Bucks"
     },
@@ -79,9 +55,33 @@
       "id": "401937098",
       "archivo": "tarjeta_401937098.json",
       "fecha_utc": "2026-12-06T23:00:00+00:00",
-      "generado_utc": "2026-12-03T07:55:25.287318+00:00",
+      "generado_utc": "2026-12-04T08:06:04.225097+00:00",
       "local": "Cleveland Cavaliers",
       "visitante": "Orlando Magic"
+    },
+    {
+      "id": "401937099",
+      "archivo": "tarjeta_401937099.json",
+      "fecha_utc": "2026-12-06T23:00:00+00:00",
+      "generado_utc": "2026-12-04T08:06:19.832510+00:00",
+      "local": "New York Knicks",
+      "visitante": "Washington Wizards"
+    },
+    {
+      "id": "401937100",
+      "archivo": "tarjeta_401937100.json",
+      "fecha_utc": "2026-12-07T00:00:00+00:00",
+      "generado_utc": "2026-12-04T08:06:35.473834+00:00",
+      "local": "Minnesota Timberwolves",
+      "visitante": "LA Clippers"
+    },
+    {
+      "id": "401937101",
+      "archivo": "tarjeta_401937101.json",
+      "fecha_utc": "2026-12-07T00:00:00+00:00",
+      "generado_utc": "2026-12-04T08:06:51.045910+00:00",
+      "local": "Oklahoma City Thunder",
+      "visitante": "Los Angeles Lakers"
     }
   ],
   "errores": []
