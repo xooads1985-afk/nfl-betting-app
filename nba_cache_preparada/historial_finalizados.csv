@@ -1714,3 +1714,6 @@ id,fecha_utc,local,visitante,finalizado,puntos_local,puntos_visitante
 401910088,2026-12-03T01:00:00+00:00,San Antonio Spurs,Toronto Raptors,True,120,109
 401910083,2026-12-03T02:00:00+00:00,Phoenix Suns,Sacramento Kings,True,116,101
 401910084,2026-12-03T03:30:00+00:00,LA Clippers,Minnesota Timberwolves,True,122,124
+401910086,2026-12-04T00:30:00+00:00,Miami Heat,Washington Wizards,True,125,121
+401910087,2026-12-04T01:00:00+00:00,Chicago Bulls,Cleveland Cavaliers,True,104,116
+401910089,2026-12-04T03:00:00+00:00,Portland Trail Blazers,Utah Jazz,True,118,109
