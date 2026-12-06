@@ -1719,3 +1719,5 @@ id,fecha_utc,local,visitante,finalizado,puntos_local,puntos_visitante
 401910089,2026-12-04T03:00:00+00:00,Portland Trail Blazers,Utah Jazz,True,118,109
 401909450,2026-12-05T00:00:00+00:00,Atlanta Hawks,Philadelphia 76ers,True,107,98
 401909451,2026-12-05T02:30:00+00:00,Dallas Mavericks,San Antonio Spurs,True,122,129
+401909452,2026-12-06T00:30:00+00:00,Detroit Pistons,Boston Celtics,True,103,117
+401909453,2026-12-06T03:00:00+00:00,Portland Trail Blazers,Memphis Grizzlies,True,88,102
