@@ -1,12 +1,12 @@
 temporada,modelo,muestra,MAE,RMSE,sesgo
-Todas,Base,3228,9.785,12.234,0.301
-Todas,Modelo C,3228,9.728,12.165,0.457
-Todas,Ridge,3228,9.739,12.217,0.741
-Todas,Bayesiano,3228,9.811,12.266,0.404
-Todas,Gradient Boosting,3228,9.819,12.305,0.552
-Todas,Ensemble,3228,9.741,12.208,0.566
-Todas,Regresión lineal,3228,9.748,12.236,0.696
-Todas,Binomial negativa,3228,9.748,12.236,0.696
+Todas,Base,3242,9.766,12.217,0.298
+Todas,Modelo C,3242,9.71,12.15,0.451
+Todas,Ridge,3242,9.721,12.201,0.735
+Todas,Bayesiano,3242,9.792,12.25,0.401
+Todas,Gradient Boosting,3242,9.802,12.289,0.549
+Todas,Ensemble,3242,9.723,12.192,0.562
+Todas,Regresión lineal,3242,9.731,12.22,0.691
+Todas,Binomial negativa,3242,9.731,12.22,0.691
 2025-26,Base,2438,9.749,12.245,0.245
 2025-26,Modelo C,2438,9.724,12.213,0.394
 2025-26,Ridge,2438,9.696,12.232,0.633
@@ -15,11 +15,11 @@ Todas,Binomial negativa,3228,9.748,12.236,0.696
 2025-26,Ensemble,2438,9.702,12.229,0.458
 2025-26,Regresión lineal,2438,9.709,12.257,0.573
 2025-26,Binomial negativa,2438,9.709,12.257,0.573
-2026-27,Base,790,9.894,12.199,0.474
-2026-27,Modelo C,790,9.74,12.015,0.652
-2026-27,Ridge,790,9.87,12.168,1.072
-2026-27,Bayesiano,790,9.874,12.169,0.564
-2026-27,Gradient Boosting,790,9.942,12.237,1.053
-2026-27,Ensemble,790,9.861,12.143,0.896
-2026-27,Regresión lineal,790,9.871,12.171,1.078
-2026-27,Binomial negativa,790,9.871,12.171,1.078
+2026-27,Base,804,9.815,12.133,0.459
+2026-27,Modelo C,804,9.668,11.955,0.626
+2026-27,Ridge,804,9.796,12.104,1.046
+2026-27,Bayesiano,804,9.797,12.103,0.549
+2026-27,Gradient Boosting,804,9.869,12.173,1.03
+2026-27,Ensemble,804,9.786,12.079,0.875
+2026-27,Regresión lineal,804,9.797,12.107,1.052
+2026-27,Binomial negativa,804,9.797,12.107,1.052
