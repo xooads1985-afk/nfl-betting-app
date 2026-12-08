@@ -1728,3 +1728,7 @@ id,fecha_utc,local,visitante,finalizado,puntos_local,puntos_visitante
 401937100,2026-12-07T00:00:00+00:00,Minnesota Timberwolves,LA Clippers,True,105,104
 401937101,2026-12-07T00:00:00+00:00,Oklahoma City Thunder,Los Angeles Lakers,True,113,117
 401937102,2026-12-07T02:00:00+00:00,Denver Nuggets,Sacramento Kings,True,115,102
+401937103,2026-12-08T00:00:00+00:00,Indiana Pacers,Miami Heat,True,138,110
+401937104,2026-12-08T00:30:00+00:00,Toronto Raptors,Charlotte Hornets,True,117,111
+401937105,2026-12-08T01:00:00+00:00,Chicago Bulls,Brooklyn Nets,True,91,118
+401937106,2026-12-08T01:00:00+00:00,New Orleans Pelicans,Golden State Warriors,True,119,120
