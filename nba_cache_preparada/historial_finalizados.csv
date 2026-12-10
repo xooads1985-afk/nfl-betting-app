@@ -1732,3 +1732,5 @@ id,fecha_utc,local,visitante,finalizado,puntos_local,puntos_visitante
 401937104,2026-12-08T00:30:00+00:00,Toronto Raptors,Charlotte Hornets,True,117,111
 401937105,2026-12-08T01:00:00+00:00,Chicago Bulls,Brooklyn Nets,True,91,118
 401937106,2026-12-08T01:00:00+00:00,New Orleans Pelicans,Golden State Warriors,True,119,120
+401937079,2026-12-09T00:00:00+00:00,Atlanta Hawks,Boston Celtics,True,97,111
+401937080,2026-12-09T02:30:00+00:00,Memphis Grizzlies,San Antonio Spurs,True,91,109
