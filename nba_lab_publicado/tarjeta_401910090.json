@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-11T15:27:05.736408+00:00",
+  "partido_id": "401910090",
+  "fecha_utc": "2026-12-12T22:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Memphis Grizzlies",
+  "visitante": "Milwaukee Bucks",
+  "proyeccion_local_ensemble": 120.0,
+  "proyeccion_visitante_ensemble": 109.75,
+  "total_modelo_c": 229.01,
+  "total_ensemble": 229.75,
+  "referencia_total_base": 229.35,
+  "edge_total_vs_base": 0.4,
+  "edge_total_modelo_c_vs_base": -0.34,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-12T22:00:00+00:00",
+    "local": "Memphis Grizzlies",
+    "visitante": "Milwaukee Bucks",
+    "equipos": {
+      "Memphis Grizzlies": {
+        "ensemble": 120.0,
+        "modelo_c": 117.9,
+        "referencia_base": 119.75,
+        "edge_vs_base": 0.25,
+        "partidos_previos": 92
+      },
+      "Milwaukee Bucks": {
+        "ensemble": 109.75,
+        "modelo_c": 111.11,
+        "referencia_base": 109.6,
+        "edge_vs_base": 0.15,
+        "partidos_previos": 92
+      }
+    },
+    "total_modelo_c": 229.01,
+    "total_ensemble": 229.75,
+    "referencia_total_base": 229.35,
+    "edge_total_vs_base": 0.4,
+    "edge_total_modelo_c_vs_base": -0.34,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}

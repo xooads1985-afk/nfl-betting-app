@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-11T15:27:50.682285+00:00",
+  "partido_id": "401910093",
+  "fecha_utc": "2026-12-13T01:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Cleveland Cavaliers",
+  "visitante": "Golden State Warriors",
+  "proyeccion_local_ensemble": 112.4,
+  "proyeccion_visitante_ensemble": 117.57,
+  "total_modelo_c": 231.93,
+  "total_ensemble": 229.97,
+  "referencia_total_base": 232.1,
+  "edge_total_vs_base": -2.13,
+  "edge_total_modelo_c_vs_base": -0.17,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-13T01:00:00+00:00",
+    "local": "Cleveland Cavaliers",
+    "visitante": "Golden State Warriors",
+    "equipos": {
+      "Cleveland Cavaliers": {
+        "ensemble": 112.4,
+        "modelo_c": 114.36,
+        "referencia_base": 113.6,
+        "edge_vs_base": -1.2,
+        "partidos_previos": 93
+      },
+      "Golden State Warriors": {
+        "ensemble": 117.57,
+        "modelo_c": 117.57,
+        "referencia_base": 118.5,
+        "edge_vs_base": -0.93,
+        "partidos_previos": 93
+      }
+    },
+    "total_modelo_c": 231.93,
+    "total_ensemble": 229.97,
+    "referencia_total_base": 232.1,
+    "edge_total_vs_base": -2.13,
+    "edge_total_modelo_c_vs_base": -0.17,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
