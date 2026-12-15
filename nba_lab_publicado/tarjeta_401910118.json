@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-15T14:13:25.361744+00:00",
+  "partido_id": "401910118",
+  "fecha_utc": "2026-12-17T00:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Charlotte Hornets",
+  "visitante": "LA Clippers",
+  "proyeccion_local_ensemble": 110.84,
+  "proyeccion_visitante_ensemble": 112.08,
+  "total_modelo_c": 222.8,
+  "total_ensemble": 222.92,
+  "referencia_total_base": 218.65,
+  "edge_total_vs_base": 4.27,
+  "edge_total_modelo_c_vs_base": 4.15,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-17T00:00:00+00:00",
+    "local": "Charlotte Hornets",
+    "visitante": "LA Clippers",
+    "equipos": {
+      "Charlotte Hornets": {
+        "ensemble": 110.84,
+        "modelo_c": 108.82,
+        "referencia_base": 106.75,
+        "edge_vs_base": 4.09,
+        "partidos_previos": 93
+      },
+      "LA Clippers": {
+        "ensemble": 112.08,
+        "modelo_c": 113.98,
+        "referencia_base": 111.9,
+        "edge_vs_base": 0.18,
+        "partidos_previos": 91
+      }
+    },
+    "total_modelo_c": 222.8,
+    "total_ensemble": 222.92,
+    "referencia_total_base": 218.65,
+    "edge_total_vs_base": 4.27,
+    "edge_total_modelo_c_vs_base": 4.15,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}

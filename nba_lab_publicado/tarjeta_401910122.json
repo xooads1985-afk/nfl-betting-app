@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-15T14:14:24.912908+00:00",
+  "partido_id": "401910122",
+  "fecha_utc": "2026-12-17T00:30:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Brooklyn Nets",
+  "visitante": "Dallas Mavericks",
+  "proyeccion_local_ensemble": 109.21,
+  "proyeccion_visitante_ensemble": 116.18,
+  "total_modelo_c": 223.11,
+  "total_ensemble": 225.39,
+  "referencia_total_base": 223.15,
+  "edge_total_vs_base": 2.24,
+  "edge_total_modelo_c_vs_base": -0.04,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-17T00:30:00+00:00",
+    "local": "Brooklyn Nets",
+    "visitante": "Dallas Mavericks",
+    "equipos": {
+      "Brooklyn Nets": {
+        "ensemble": 109.21,
+        "modelo_c": 109.18,
+        "referencia_base": 107.6,
+        "edge_vs_base": 1.61,
+        "partidos_previos": 92
+      },
+      "Dallas Mavericks": {
+        "ensemble": 116.18,
+        "modelo_c": 113.93,
+        "referencia_base": 115.55,
+        "edge_vs_base": 0.63,
+        "partidos_previos": 93
+      }
+    },
+    "total_modelo_c": 223.11,
+    "total_ensemble": 225.39,
+    "referencia_total_base": 223.15,
+    "edge_total_vs_base": 2.24,
+    "edge_total_modelo_c_vs_base": -0.04,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
