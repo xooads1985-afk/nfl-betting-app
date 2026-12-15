@@ -1,11 +1,11 @@
 {
   "version": 1,
   "fuente": "ESPN scoreboard",
-  "generado_utc": "2026-12-14T03:54:01.529369+00:00",
+  "generado_utc": "2026-12-15T10:11:17.186907+00:00",
   "desde": "2025-10-21",
-  "hasta": "2026-12-14",
-  "partidos": 1762,
-  "sha256": "a340c8eb1b3bf3897223bc87c4378e675a8951facab4144da338d881f58037b8",
+  "hasta": "2026-12-15",
+  "partidos": 1774,
+  "sha256": "823ab1687f583cd1a588bea45c70a687d7e196e621d64964f49fee75786c5f6d",
   "columnas": [
     "id",
     "fecha_utc",
