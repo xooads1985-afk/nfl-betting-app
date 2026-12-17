@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-17T06:14:21.914164+00:00",
+  "partido_id": "401910144",
+  "fecha_utc": "2026-12-19T01:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "San Antonio Spurs",
+  "visitante": "Chicago Bulls",
+  "proyeccion_local_ensemble": 125.37,
+  "proyeccion_visitante_ensemble": 108.89,
+  "total_modelo_c": 234.66,
+  "total_ensemble": 234.26,
+  "referencia_total_base": 235.9,
+  "edge_total_vs_base": -1.64,
+  "edge_total_modelo_c_vs_base": -1.24,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-19T01:00:00+00:00",
+    "local": "San Antonio Spurs",
+    "visitante": "Chicago Bulls",
+    "equipos": {
+      "San Antonio Spurs": {
+        "ensemble": 125.37,
+        "modelo_c": 123.47,
+        "referencia_base": 125.75,
+        "edge_vs_base": -0.38,
+        "partidos_previos": 94
+      },
+      "Chicago Bulls": {
+        "ensemble": 108.89,
+        "modelo_c": 111.19,
+        "referencia_base": 110.15,
+        "edge_vs_base": -1.26,
+        "partidos_previos": 91
+      }
+    },
+    "total_modelo_c": 234.66,
+    "total_ensemble": 234.26,
+    "referencia_total_base": 235.9,
+    "edge_total_vs_base": -1.64,
+    "edge_total_modelo_c_vs_base": -1.24,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
