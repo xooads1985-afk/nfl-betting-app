@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-19T05:29:56.039468+00:00",
+  "partido_id": "401910145",
+  "fecha_utc": "2026-12-19T23:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Charlotte Hornets",
+  "visitante": "Portland Trail Blazers",
+  "proyeccion_local_ensemble": 109.24,
+  "proyeccion_visitante_ensemble": 115.78,
+  "total_modelo_c": 223.1,
+  "total_ensemble": 225.02,
+  "referencia_total_base": 220.9,
+  "edge_total_vs_base": 4.12,
+  "edge_total_modelo_c_vs_base": 2.2,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-19T23:00:00+00:00",
+    "local": "Charlotte Hornets",
+    "visitante": "Portland Trail Blazers",
+    "equipos": {
+      "Charlotte Hornets": {
+        "ensemble": 109.24,
+        "modelo_c": 106.63,
+        "referencia_base": 105.55,
+        "edge_vs_base": 3.69,
+        "partidos_previos": 93
+      },
+      "Portland Trail Blazers": {
+        "ensemble": 115.78,
+        "modelo_c": 116.47,
+        "referencia_base": 115.35,
+        "edge_vs_base": 0.43,
+        "partidos_previos": 91
+      }
+    },
+    "total_modelo_c": 223.1,
+    "total_ensemble": 225.02,
+    "referencia_total_base": 220.9,
+    "edge_total_vs_base": 4.12,
+    "edge_total_modelo_c_vs_base": 2.2,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
