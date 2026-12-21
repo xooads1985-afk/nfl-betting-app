@@ -1807,3 +1807,13 @@ id,fecha_utc,local,visitante,finalizado,puntos_local,puntos_visitante
 401910146,2026-12-20T00:00:00+00:00,Atlanta Hawks,Orlando Magic,True,99,91
 401910147,2026-12-20T01:00:00+00:00,Dallas Mavericks,Chicago Bulls,True,128,107
 401910148,2026-12-20T02:00:00+00:00,Denver Nuggets,Los Angeles Lakers,True,106,114
+401910149,2026-12-20T20:00:00+00:00,Brooklyn Nets,Washington Wizards,True,105,102
+401910150,2026-12-20T20:30:00+00:00,Toronto Raptors,Houston Rockets,True,108,106
+401910151,2026-12-20T21:00:00+00:00,Memphis Grizzlies,Phoenix Suns,True,96,105
+401910152,2026-12-20T23:00:00+00:00,Cleveland Cavaliers,Utah Jazz,True,119,115
+401910153,2026-12-20T23:00:00+00:00,Miami Heat,Sacramento Kings,True,119,107
+401910154,2026-12-21T00:00:00+00:00,Atlanta Hawks,Oklahoma City Thunder,True,110,120
+401910155,2026-12-21T00:00:00+00:00,New Orleans Pelicans,San Antonio Spurs,True,96,109
+401910156,2026-12-21T01:00:00+00:00,Boston Celtics,Detroit Pistons,True,118,115
+401910157,2026-12-21T01:00:00+00:00,Milwaukee Bucks,Golden State Warriors,True,101,116
+401910158,2026-12-21T03:00:00+00:00,LA Clippers,Indiana Pacers,True,124,132
