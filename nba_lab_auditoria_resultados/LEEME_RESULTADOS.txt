@@ -1,6 +1,6 @@
-Filas: 3400
-Partidos únicos: 1700
-Pares válidos: 1700
+Filas: 3420
+Partidos únicos: 1710
+Pares válidos: 1710
 Incidencias detectadas: 0
 
 Nota: la comprobación de ausencia de fuga temporal requiere además pruebas sobre el código y datos fuente.
