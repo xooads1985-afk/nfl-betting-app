@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-21T05:59:20.810770+00:00",
+  "partido_id": "401910167",
+  "fecha_utc": "2026-12-22T03:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Los Angeles Lakers",
+  "visitante": "Indiana Pacers",
+  "proyeccion_local_ensemble": 117.69,
+  "proyeccion_visitante_ensemble": 112.82,
+  "total_modelo_c": 230.68,
+  "total_ensemble": 230.51,
+  "referencia_total_base": 230.65,
+  "edge_total_vs_base": -0.14,
+  "edge_total_modelo_c_vs_base": 0.03,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-22T03:00:00+00:00",
+    "local": "Los Angeles Lakers",
+    "visitante": "Indiana Pacers",
+    "equipos": {
+      "Los Angeles Lakers": {
+        "ensemble": 117.69,
+        "modelo_c": 118.16,
+        "referencia_base": 118.0,
+        "edge_vs_base": -0.31,
+        "partidos_previos": 94
+      },
+      "Indiana Pacers": {
+        "ensemble": 112.82,
+        "modelo_c": 112.52,
+        "referencia_base": 112.65,
+        "edge_vs_base": 0.17,
+        "partidos_previos": 93
+      }
+    },
+    "total_modelo_c": 230.68,
+    "total_ensemble": 230.51,
+    "referencia_total_base": 230.65,
+    "edge_total_vs_base": -0.14,
+    "edge_total_modelo_c_vs_base": 0.03,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-21T05:57:37.939982+00:00",
+  "partido_id": "401910162",
+  "fecha_utc": "2026-12-22T00:30:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Brooklyn Nets",
+  "visitante": "Portland Trail Blazers",
+  "proyeccion_local_ensemble": 111.65,
+  "proyeccion_visitante_ensemble": 117.38,
+  "total_modelo_c": 226.75,
+  "total_ensemble": 229.03,
+  "referencia_total_base": 227.7,
+  "edge_total_vs_base": 1.33,
+  "edge_total_modelo_c_vs_base": -0.95,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-22T00:30:00+00:00",
+    "local": "Brooklyn Nets",
+    "visitante": "Portland Trail Blazers",
+    "equipos": {
+      "Brooklyn Nets": {
+        "ensemble": 111.65,
+        "modelo_c": 110.08,
+        "referencia_base": 110.05,
+        "edge_vs_base": 1.6,
+        "partidos_previos": 92
+      },
+      "Portland Trail Blazers": {
+        "ensemble": 117.38,
+        "modelo_c": 116.67,
+        "referencia_base": 117.65,
+        "edge_vs_base": -0.27,
+        "partidos_previos": 91
+      }
+    },
+    "total_modelo_c": 226.75,
+    "total_ensemble": 229.03,
+    "referencia_total_base": 227.7,
+    "edge_total_vs_base": 1.33,
+    "edge_total_modelo_c_vs_base": -0.95,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
