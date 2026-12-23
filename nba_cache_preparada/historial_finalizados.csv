@@ -1827,3 +1827,6 @@ id,fecha_utc,local,visitante,finalizado,puntos_local,puntos_visitante
 401910166,2026-12-22T01:00:00+00:00,San Antonio Spurs,Milwaukee Bucks,True,118,103
 401910167,2026-12-22T03:00:00+00:00,Los Angeles Lakers,Indiana Pacers,True,109,108
 401910168,2026-12-22T03:30:00+00:00,LA Clippers,Denver Nuggets,True,88,126
+401910169,2026-12-23T00:00:00+00:00,Washington Wizards,Toronto Raptors,True,109,102
+401910170,2026-12-23T01:00:00+00:00,Oklahoma City Thunder,Detroit Pistons,True,117,127
+401910171,2026-12-23T03:30:00+00:00,Golden State Warriors,Dallas Mavericks,True,118,128
