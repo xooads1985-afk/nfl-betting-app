@@ -1,87 +1,87 @@
 {
   "esquema": "nba_indice_publicado_v1",
-  "generado_utc": "2026-12-23T23:19:23.814996+00:00",
+  "generado_utc": "2026-12-24T06:28:53.384743+00:00",
   "cantidad": 10,
   "tarjetas": [
     {
-      "id": "401910172",
-      "archivo": "tarjeta_401910172.json",
-      "fecha_utc": "2026-12-24T00:00:00+00:00",
-      "generado_utc": "2026-12-23T23:17:09.073152+00:00",
-      "local": "Atlanta Hawks",
-      "visitante": "Detroit Pistons"
-    },
-    {
-      "id": "401910173",
-      "archivo": "tarjeta_401910173.json",
-      "fecha_utc": "2026-12-24T00:00:00+00:00",
-      "generado_utc": "2026-12-23T23:17:24.065246+00:00",
-      "local": "Orlando Magic",
-      "visitante": "Charlotte Hornets"
-    },
-    {
-      "id": "401910174",
-      "archivo": "tarjeta_401910174.json",
-      "fecha_utc": "2026-12-24T00:00:00+00:00",
-      "generado_utc": "2026-12-23T23:17:38.909534+00:00",
-      "local": "Washington Wizards",
-      "visitante": "Cleveland Cavaliers"
-    },
-    {
-      "id": "401910175",
-      "archivo": "tarjeta_401910175.json",
-      "fecha_utc": "2026-12-24T00:30:00+00:00",
-      "generado_utc": "2026-12-23T23:17:53.903682+00:00",
-      "local": "Boston Celtics",
-      "visitante": "Portland Trail Blazers"
-    },
-    {
-      "id": "401910176",
-      "archivo": "tarjeta_401910176.json",
-      "fecha_utc": "2026-12-24T00:30:00+00:00",
-      "generado_utc": "2026-12-23T23:18:08.867850+00:00",
-      "local": "Brooklyn Nets",
+      "id": "401909097",
+      "archivo": "tarjeta_401909097.json",
+      "fecha_utc": "2026-12-25T17:00:00+00:00",
+      "generado_utc": "2026-12-24T06:26:20.314104+00:00",
+      "local": "New York Knicks",
       "visitante": "San Antonio Spurs"
     },
     {
-      "id": "401910177",
-      "archivo": "tarjeta_401910177.json",
-      "fecha_utc": "2026-12-24T00:30:00+00:00",
-      "generado_utc": "2026-12-23T23:18:23.846110+00:00",
-      "local": "Miami Heat",
-      "visitante": "Chicago Bulls"
+      "id": "401909098",
+      "archivo": "tarjeta_401909098.json",
+      "fecha_utc": "2026-12-25T19:30:00+00:00",
+      "generado_utc": "2026-12-24T06:26:37.401642+00:00",
+      "local": "Boston Celtics",
+      "visitante": "Miami Heat"
     },
     {
-      "id": "401910178",
-      "archivo": "tarjeta_401910178.json",
-      "fecha_utc": "2026-12-24T00:30:00+00:00",
-      "generado_utc": "2026-12-23T23:18:38.806792+00:00",
-      "local": "New York Knicks",
-      "visitante": "Utah Jazz"
+      "id": "401909099",
+      "archivo": "tarjeta_401909099.json",
+      "fecha_utc": "2026-12-25T22:00:00+00:00",
+      "generado_utc": "2026-12-24T06:26:54.316137+00:00",
+      "local": "Los Angeles Lakers",
+      "visitante": "Philadelphia 76ers"
     },
     {
-      "id": "401910179",
-      "archivo": "tarjeta_401910179.json",
-      "fecha_utc": "2026-12-24T00:30:00+00:00",
-      "generado_utc": "2026-12-23T23:18:53.736483+00:00",
-      "local": "Philadelphia 76ers",
-      "visitante": "Houston Rockets"
+      "id": "401909100",
+      "archivo": "tarjeta_401909100.json",
+      "fecha_utc": "2026-12-26T01:00:00+00:00",
+      "generado_utc": "2026-12-24T06:27:11.287319+00:00",
+      "local": "Minnesota Timberwolves",
+      "visitante": "Oklahoma City Thunder"
     },
     {
-      "id": "401910180",
-      "archivo": "tarjeta_401910180.json",
-      "fecha_utc": "2026-12-24T01:00:00+00:00",
-      "generado_utc": "2026-12-23T23:19:08.645025+00:00",
-      "local": "Memphis Grizzlies",
+      "id": "401909101",
+      "archivo": "tarjeta_401909101.json",
+      "fecha_utc": "2026-12-26T03:30:00+00:00",
+      "generado_utc": "2026-12-24T06:27:28.302615+00:00",
+      "local": "Golden State Warriors",
+      "visitante": "Denver Nuggets"
+    },
+    {
+      "id": "401910187",
+      "archivo": "tarjeta_401910187.json",
+      "fecha_utc": "2026-12-26T18:00:00+00:00",
+      "generado_utc": "2026-12-24T06:27:45.252936+00:00",
+      "local": "Washington Wizards",
+      "visitante": "Portland Trail Blazers"
+    },
+    {
+      "id": "401910188",
+      "archivo": "tarjeta_401910188.json",
+      "fecha_utc": "2026-12-26T20:30:00+00:00",
+      "generado_utc": "2026-12-24T06:28:02.198807+00:00",
+      "local": "Atlanta Hawks",
+      "visitante": "Charlotte Hornets"
+    },
+    {
+      "id": "401910189",
+      "archivo": "tarjeta_401910189.json",
+      "fecha_utc": "2026-12-26T22:00:00+00:00",
+      "generado_utc": "2026-12-24T06:28:19.239982+00:00",
+      "local": "Utah Jazz",
+      "visitante": "Indiana Pacers"
+    },
+    {
+      "id": "401910190",
+      "archivo": "tarjeta_401910190.json",
+      "fecha_utc": "2026-12-26T23:00:00+00:00",
+      "generado_utc": "2026-12-24T06:28:36.186421+00:00",
+      "local": "Brooklyn Nets",
+      "visitante": "New Orleans Pelicans"
+    },
+    {
+      "id": "401910191",
+      "archivo": "tarjeta_401910191.json",
+      "fecha_utc": "2026-12-27T00:00:00+00:00",
+      "generado_utc": "2026-12-24T06:28:53.225715+00:00",
+      "local": "Orlando Magic",
       "visitante": "Toronto Raptors"
-    },
-    {
-      "id": "401910181",
-      "archivo": "tarjeta_401910181.json",
-      "fecha_utc": "2026-12-24T01:00:00+00:00",
-      "generado_utc": "2026-12-23T23:19:23.660536+00:00",
-      "local": "Milwaukee Bucks",
-      "visitante": "Minnesota Timberwolves"
     }
   ],
   "errores": []
