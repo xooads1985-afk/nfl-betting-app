@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-26T06:19:44.607038+00:00",
+  "partido_id": "401910196",
+  "fecha_utc": "2026-12-27T23:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Cleveland Cavaliers",
+  "visitante": "Washington Wizards",
+  "proyeccion_local_ensemble": 116.34,
+  "proyeccion_visitante_ensemble": 112.0,
+  "total_modelo_c": 228.22,
+  "total_ensemble": 228.34,
+  "referencia_total_base": 225.95,
+  "edge_total_vs_base": 2.39,
+  "edge_total_modelo_c_vs_base": 2.27,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-27T23:00:00+00:00",
+    "local": "Cleveland Cavaliers",
+    "visitante": "Washington Wizards",
+    "equipos": {
+      "Cleveland Cavaliers": {
+        "ensemble": 116.34,
+        "modelo_c": 116.71,
+        "referencia_base": 115.35,
+        "edge_vs_base": 0.99,
+        "partidos_previos": 93
+      },
+      "Washington Wizards": {
+        "ensemble": 112.0,
+        "modelo_c": 111.51,
+        "referencia_base": 110.6,
+        "edge_vs_base": 1.4,
+        "partidos_previos": 93
+      }
+    },
+    "total_modelo_c": 228.22,
+    "total_ensemble": 228.34,
+    "referencia_total_base": 225.95,
+    "edge_total_vs_base": 2.39,
+    "edge_total_modelo_c_vs_base": 2.27,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
