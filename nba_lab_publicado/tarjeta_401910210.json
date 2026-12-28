@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-28T07:01:14.551764+00:00",
+  "partido_id": "401910210",
+  "fecha_utc": "2026-12-29T03:30:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Denver Nuggets",
+  "visitante": "Minnesota Timberwolves",
+  "proyeccion_local_ensemble": 110.97,
+  "proyeccion_visitante_ensemble": 115.73,
+  "total_modelo_c": 228.85,
+  "total_ensemble": 226.7,
+  "referencia_total_base": 226.1,
+  "edge_total_vs_base": 0.6,
+  "edge_total_modelo_c_vs_base": 2.75,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-29T03:30:00+00:00",
+    "local": "Denver Nuggets",
+    "visitante": "Minnesota Timberwolves",
+    "equipos": {
+      "Denver Nuggets": {
+        "ensemble": 110.97,
+        "modelo_c": 112.91,
+        "referencia_base": 111.05,
+        "edge_vs_base": -0.08,
+        "partidos_previos": 91
+      },
+      "Minnesota Timberwolves": {
+        "ensemble": 115.73,
+        "modelo_c": 115.94,
+        "referencia_base": 115.05,
+        "edge_vs_base": 0.68,
+        "partidos_previos": 93
+      }
+    },
+    "total_modelo_c": 228.85,
+    "total_ensemble": 226.7,
+    "referencia_total_base": 226.1,
+    "edge_total_vs_base": 0.6,
+    "edge_total_modelo_c_vs_base": 2.75,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}

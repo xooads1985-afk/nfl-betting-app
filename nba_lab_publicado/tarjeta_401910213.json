@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2026-12-28T07:01:51.083707+00:00",
+  "partido_id": "401910213",
+  "fecha_utc": "2026-12-30T00:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Indiana Pacers",
+  "visitante": "LA Clippers",
+  "proyeccion_local_ensemble": 114.21,
+  "proyeccion_visitante_ensemble": 113.92,
+  "total_modelo_c": 226.88,
+  "total_ensemble": 228.13,
+  "referencia_total_base": 226.7,
+  "edge_total_vs_base": 1.43,
+  "edge_total_modelo_c_vs_base": 0.18,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2026-12-30T00:00:00+00:00",
+    "local": "Indiana Pacers",
+    "visitante": "LA Clippers",
+    "equipos": {
+      "Indiana Pacers": {
+        "ensemble": 114.21,
+        "modelo_c": 112.52,
+        "referencia_base": 113.0,
+        "edge_vs_base": 1.21,
+        "partidos_previos": 93
+      },
+      "LA Clippers": {
+        "ensemble": 113.92,
+        "modelo_c": 114.36,
+        "referencia_base": 113.7,
+        "edge_vs_base": 0.22,
+        "partidos_previos": 91
+      }
+    },
+    "total_modelo_c": 226.88,
+    "total_ensemble": 228.13,
+    "referencia_total_base": 226.7,
+    "edge_total_vs_base": 1.43,
+    "edge_total_modelo_c_vs_base": 0.18,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
