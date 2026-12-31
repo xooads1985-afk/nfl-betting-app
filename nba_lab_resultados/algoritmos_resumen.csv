@@ -1,10 +1,10 @@
 Modelo,Predicciones,MAE,RMSE,Sesgo
-Base,3552,9.719,12.185,0.235
-Modelo C,3552,9.653,12.106,0.44
-Ridge,3552,9.668,12.156,0.689
-Bayesiano,3552,9.742,12.212,0.345
-Gradient Boosting,3552,9.755,12.242,0.54
+Base,3564,9.709,12.173,0.242
+Modelo C,3564,9.643,12.094,0.447
+Ridge,3564,9.656,12.143,0.695
+Bayesiano,3564,9.732,12.2,0.352
+Gradient Boosting,3564,9.743,12.23,0.549
 Posesiones + eficiencia,0,,,
-Ensemble,3552,9.675,12.15,0.525
-Regresión lineal,3552,9.677,12.174,0.648
-Binomial negativa,3552,9.677,12.174,0.648
+Ensemble,3564,9.663,12.138,0.532
+Regresión lineal,3564,9.665,12.161,0.655
+Binomial negativa,3564,9.665,12.161,0.655
