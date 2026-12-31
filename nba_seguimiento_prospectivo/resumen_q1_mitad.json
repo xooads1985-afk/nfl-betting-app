@@ -1,43 +1,43 @@
 {
-  "generado_utc": "2026-12-31T02:40:28.839094+00:00",
+  "generado_utc": "2026-12-31T10:51:20.143280+00:00",
   "pronosticos_guardados": 334,
-  "nuevos_pronosticos": 10,
-  "partidos_evaluados": 304,
-  "nuevas_evaluaciones": 1,
+  "nuevos_pronosticos": 0,
+  "partidos_evaluados": 309,
+  "nuevas_evaluaciones": 5,
   "sin_muestra_suficiente": 0,
   "metricas": {
     "q1": {
       "local": {
-        "n": 304,
-        "mae": 4.926,
-        "sesgo": -0.359
+        "n": 309,
+        "mae": 4.899,
+        "sesgo": -0.382
       },
       "visitante": {
-        "n": 304,
-        "mae": 4.873,
-        "sesgo": 0.63
+        "n": 309,
+        "mae": 4.899,
+        "sesgo": 0.567
       },
       "total": {
-        "n": 304,
-        "mae": 6.634,
-        "sesgo": 0.27
+        "n": 309,
+        "mae": 6.639,
+        "sesgo": 0.184
       }
     },
     "mitad": {
       "local": {
-        "n": 304,
-        "mae": 6.747,
-        "sesgo": 1.07
+        "n": 309,
+        "mae": 6.699,
+        "sesgo": 1.019
       },
       "visitante": {
-        "n": 304,
-        "mae": 6.509,
-        "sesgo": 1.352
+        "n": 309,
+        "mae": 6.462,
+        "sesgo": 1.318
       },
       "total": {
-        "n": 304,
-        "mae": 9.8,
-        "sesgo": 2.422
+        "n": 309,
+        "mae": 9.752,
+        "sesgo": 2.337
       }
     }
   },
