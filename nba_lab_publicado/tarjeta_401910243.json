@@ -1,0 +1,55 @@
+{
+  "esquema": "nba_tarjeta_futura_v1",
+  "generado_utc": "2027-01-01T07:20:54.839901+00:00",
+  "partido_id": "401910243",
+  "fecha_utc": "2027-01-03T00:00:00+00:00",
+  "estado": "experimental_prepartido",
+  "local": "Indiana Pacers",
+  "visitante": "Minnesota Timberwolves",
+  "proyeccion_local_ensemble": 109.46,
+  "proyeccion_visitante_ensemble": 116.41,
+  "total_modelo_c": 223.66,
+  "total_ensemble": 225.87,
+  "referencia_total_base": 224.4,
+  "edge_total_vs_base": 1.47,
+  "edge_total_modelo_c_vs_base": -0.74,
+  "pace_prepartido": null,
+  "detalle_motor": {
+    "fecha_utc": "2027-01-03T00:00:00+00:00",
+    "local": "Indiana Pacers",
+    "visitante": "Minnesota Timberwolves",
+    "equipos": {
+      "Indiana Pacers": {
+        "ensemble": 109.46,
+        "modelo_c": 108.17,
+        "referencia_base": 108.65,
+        "edge_vs_base": 0.81,
+        "partidos_previos": 93
+      },
+      "Minnesota Timberwolves": {
+        "ensemble": 116.41,
+        "modelo_c": 115.49,
+        "referencia_base": 115.75,
+        "edge_vs_base": 0.66,
+        "partidos_previos": 93
+      }
+    },
+    "total_modelo_c": 223.66,
+    "total_ensemble": 225.87,
+    "referencia_total_base": 224.4,
+    "edge_total_vs_base": 1.47,
+    "edge_total_modelo_c_vs_base": -0.74,
+    "pace_prepartido": null,
+    "entrenamiento_observaciones": 2674,
+    "historial_partidos": 1385,
+    "origen": "prepartido_experimental",
+    "nota": "Edge frente a Base es diferencia estadística; no representa cuotas. Pace sin datos se indica null."
+  },
+  "nota": "Estimación estadística experimental; no es un resultado garantizado.",
+  "auditoria_guardia": {
+    "historial_recibido": 1547,
+    "historial_regular_anterior": 1385,
+    "filtro": "temporada_regular_verificada_y_fecha_estrictamente_anterior",
+    "fuente_tipo": "tipo_competicion"
+  }
+}
